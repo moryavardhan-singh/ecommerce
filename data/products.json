@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "name": "Basic T-Shirt",
+    "description": "A clean, simple shirt for everyday wear.",
+    "price": 20
+  },
+  {
+    "id": "2",
+    "name": "Classic Mug",
+    "description": "A durable mug for coffee, tea, or water.",
+    "price": 12
+  }
+]
